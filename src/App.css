@@ -1,38 +1,98 @@
-.App {
+ *{
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+ }
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+}
+h1, h2, h3 {
+  color: #333;
+}
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+a:hover {
+  color: #0056b3;
+}
+.home{
+  width: 100%;
+  height: 100vh;
+  margin:  1rem auto;;
+}
+.navbar{
+  width: 90%;
+  margin: 1rem auto;
+  justify-items: center;
+}
+.navbar  li{
+  display: inline-block;
+  padding: 10px 25px;
+
+  font-size: 1.5rem;
+}
+.container1{
+  width: 80%;
+  margin: 0 auto;
+}
+#home-intro{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.home-content{
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 2rem;
+  padding: 1rem 0;
+}
+.home-content p{
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #555;
+  margin-left: 1rem;
+}
+.truck{
+  font-size: 2rem;
+  color: #007bff;
+}
+#menu-items{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+}
+.item{
+  border: 2px solid black;
+  margin: 1rem 1rem;
+  width: 200px;
+  height: auto;
+  justify-items: center;
+  align-items: center;
+}
+.item a{
+  text-decoration: none;
+  color: black;
+}
+.price{
+  color: green;
+  /* margin: 0.5rem 0; */
+}
+.item-details h2{
+  padding: 1rem;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.item-details p{
+  padding: 0.5rem;
+  text-align: center;
+}
+.item-meta span{
+  margin: 0.3rem;
+  font-size: 1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}

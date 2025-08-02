@@ -1,0 +1,77 @@
+
+.mega-menu {
+  width: 200px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.mega-menu h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #333;
+}
+
+.main-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  /* position: relative; */
+  padding: 12px 16px;
+  background-color: #f8f8f8;
+  margin-bottom: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.9s;
+}
+
+.menu-item:hover {
+  background-color: #8de8eb;
+}
+
+.submenu {
+  display: none;
+  /* position: absolute; */
+  /* left: 100%;
+  top: 0; */
+  min-width: 200px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 4px;
+  z-index: 10;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item:hover .submenu {
+  display: block;
+}
+
+.submenu li {
+  list-style: none;
+  padding: 8px 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.submenu li:hover {
+  background-color: #f2f2f2;
+  border-radius: 4px;
+}
+
+.submenu-title {
+  font-weight: bold;
+  font-size: 15px;
+  color: #2aeff9;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+
+/* ============================================= */
